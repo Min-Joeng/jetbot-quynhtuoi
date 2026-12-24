@@ -1,0 +1,6 @@
+{
+  "name": "JetBot AprilTag 3D Simulator",
+  "description": "Interactive 3D Three.js simulation of CMU11-JETBOT AprilTag navigation, virtual CSI camera 640x480, and LIDAR obstacle avoidance.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
